@@ -19,20 +19,61 @@ According to Li et al. (2016) there are three generations of home automation:
 3. Third generation: robot buddy who interacts with humans, e.g. Robot Rovio, Roomba.<br>
 The word "domotics" (and "domotica" when used as a verb) is a contraction of the Latin word for a home (domus) and the word robotics.
 <br>
+
 # Applications and technologies<br>
+
 * Heating, ventilation and air conditioning (HVAC): it is possible to have remote control of all home energy monitors over the internet incorporating a simple and friendly user interface.
+
 * Lighting control system
+
 * Occupancy-aware control system: it is possible to sense the occupancy of the home using smart meters and environmental sensors like CO2 sensors, which can be integrated into the building automation system to trigger automatic responses for energy efficiency and building comfort applications.
+
 * Appliance control and integration with the smart grid and a smart meter, taking advantage, for instance, of high solar panel output in the middle of the day to run washing machines.
+
 * Security: a household security system integrated with a home automation system can provide additional services such as remote surveillance of security cameras over the Internet, or central locking of all perimeter doors and windows.
+
 * Leak detection, smoke and CO detectors.
-* Indoor positioning systems
-* Home automation for the elderly and disabled
+
+* Indoor positioning systems.
+
+* Home automation for the elderly and disabled.
+
 * Pet Care, for example tracking the pets movements and controlling access rights.
 <br>
+
 # Implementations<br>
+
 In a review of home automation devices, Consumer Reports found two main concerns for consumers:
+
 * A WiFi network connected to the internet can be vulnerable to hacking.
+
 * Technology is still in its infancy, and consumers could invest in a system that becomes abandonware. In 2014, Google bought the company selling the Revolv Hub home automation system, integrated it with Nest and in 2016 shut down the servers Revolv Hub depended on, rendering the hardware useless.<br>
+
 Microsoft Research found in 2011, that home automation could involve high cost of ownership, inflexibility of interconnected devices, and poor manageability.<br>
+
 Historically systems have been sold as complete systems where the consumer relies on one vendor for the entire system including the hardware, the communications protocol, the central hub, and the user interface. However, there are now open source software systems which can be used with proprietary hardware.
+<br>
+
+# Criticism and controversies<br>
+
+Home automation suffers from platform fragmentation and lack of technical standards a situation where the variety of home automation devices, in terms of both hardware variations and differences in the software running on them, makes the task of developing applications that work consistently between different inconsistent technology ecosystems hard. Customers may be hesitant to bet their IoT future on proprietary software or hardware devices that use proprietary protocols that may fade or become difficult to customize and interconnect.
+
+The nature of home automation devices can also be a problem for security, since patches to bugs found in the core operating system often do not reach users of older and lower-price devices. One set of researchers say that the failure of vendors to support older devices with patches and updates leaves more than 87% of active devices vulnerable.
+
+# See also
+
+* [Home automation for the elderly and disabled](https://en.wikipedia.org/wiki/Home_automation_for_the_elderly_and_disabled)
+
+* [Internet of Things](https://en.wikipedia.org/wiki/Internet_of_things)
+
+* [List of home automation software and hardware](https://en.wikipedia.org/wiki/List_of_home_automation_software)
+
+* [Index of home automation articles](https://en.wikipedia.org/wiki/Index_of_home_automation_articles)
+
+* [List of network buses](https://en.wikipedia.org/wiki/List_of_network_buses)
+
+* [Mobile manipulator and Mobile robot](https://en.wikipedia.org/wiki/Mobile_manipulator)
+
+* [Smart device](https://en.wikipedia.org/wiki/Smart_device)
+
+* [Web of Things](https://en.wikipedia.org/wiki/Web_of_Things)
